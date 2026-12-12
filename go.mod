@@ -1,6 +1,6 @@
 module github.com/sans-sroc/file_exporter
 
-go 1.25.0
+go 1.26
 
 require (
 	github.com/gorilla/mux v1.8.1
@@ -9,6 +9,7 @@ require (
 	github.com/rancher/wrangler v0.8.7
 	github.com/sirupsen/logrus v1.9.3
 	github.com/urfave/cli/v2 v2.27.7
+	github.com/urfave/cli/v3 v3.15.0
 	golang.org/x/sys v0.44.0
 )
 
