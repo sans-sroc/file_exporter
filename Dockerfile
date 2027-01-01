@@ -6,7 +6,7 @@ ARG branch=master
 ENV BRANCH=${branch}
 RUN make release && cp release/file_exporter /go/bin/file_exporter
 
-FROM cgr.dev/chainguard/wolfi-base:latest@sha256:52f88fede0eba350de7be98a4a803be5072e5ddcd8b5c7226d3ebbcd126fb388 as base
+FROM cgr.dev/chainguard/wolfi-base:latest@sha256:b21adfae7b9dbb0d111b082ad484b38ec007d86b3bdc5b67b2bdeafbeebb82d1 as base
 ENTRYPOINT ["/usr/bin/tini", "--", "/usr/bin/file_exporter"]
 RUN apk update && apk add tini
 RUN adduser -D -u 999 file_exporter
